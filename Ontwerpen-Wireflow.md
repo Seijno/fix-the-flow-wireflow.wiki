@@ -2,6 +2,9 @@
 ## Inleiding
 Voor deze taak moet ik een wireflow maken over een functie binnen mijn project. Ik heb gekozen voor een filter systeem met behulp van checkboxes die met javascript ervoor gaan zorgen dat de juiste initiatieven getoond gaan worden.
 
+## User story
+Voor deze functie bestaat de volgende userstory: "ik als een (oudere) bezoeker wil een duidelijk filter systeem zodat ik op de relevante initiatieven kan zoeken die voor mij bedoelt zijn"
+
 ## Ontwerp
 Stap 1:
 
